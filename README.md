@@ -6,7 +6,7 @@ I study how geospatial foundation embeddings behave in real mapping work, from b
 
 **Papers**
 
-Three first-author manuscripts are under review. Titles will be added on publication.
+Four first-author manuscripts are under review. Titles will be added on publication.
 
 **Awards**
 
