@@ -6,7 +6,7 @@ I study how geospatial foundation embeddings behave in real mapping work, from b
 
 **Papers**
 
-- High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings. *ISPRS Journal of Photogrammetry and Remote Sensing*, accepted. [arXiv](https://arxiv.org/abs/2612.13604)
+- High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings. *ISPRS Journal of Photogrammetry and Remote Sensing*, 244, 463–481 (2027). [Journal](https://doi.org/10.1016/j.isprsjprs.2026.11.051) · [arXiv](https://arxiv.org/abs/2612.13604)
 - Stable Accuracy, Drifting Reliability: Recursive Pseudo-Label Reuse in Land-Cover Mapping with Geospatial Foundation Embeddings. *GIScience & Remote Sensing*, accepted.
 
 Three more manuscripts are under review, two as first author and one as second author.
